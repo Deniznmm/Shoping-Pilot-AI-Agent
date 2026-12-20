@@ -23,7 +23,7 @@
 <div align="center">
 <img src="media/demo.gif" alt="ShopPilot AI demo" width="100%" />
 
-▶️ **[Watch the full demo video (56 s, MP4)](media/ShopPilot-AI-demo.mp4)**
+▶️ **[Watch the full demo video (61 s, MP4)](media/ShopPilot-AI-demo.mp4)**
 
 </div>
 
